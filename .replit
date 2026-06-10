@@ -1,0 +1,18 @@
+run = "pnpm install && pnpm ensure:assets && pnpm dev"
+entrypoint = "README.md"
+hidden = [".git", "node_modules", "dist", ".tmp-pixelwood"]
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "pnpm build && pnpm preview"]
+build = ["sh", "-c", "pnpm install && pnpm ensure:assets && pnpm build"]
+publicDir = "dist"
+
+[[ports]]
+localPort = 5173
+externalPort = 80
+
+[agent]
+expertMode = true

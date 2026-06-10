@@ -1,0 +1,19 @@
+{
+  "name": "pixelwood-valley",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pixelwood Valley — standalone Phaser town explorer (Gowl pack)",
+  "scripts": {
+    "dev": "node scripts/ensure-pixelwood-assets.mjs && vite --host 0.0.0.0 --port ${PORT:-5173}",
+    "build": "node scripts/ensure-pixelwood-assets.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port ${PORT:-4173}",
+    "setup:assets": "node scripts/setup-pixelwood-assets.mjs",
+    "ensure:assets": "node scripts/ensure-pixelwood-assets.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.3.5"
+  }
+}

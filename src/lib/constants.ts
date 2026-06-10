@@ -1,0 +1,9 @@
+export const TILE_PX = 16;
+export const TILE_SCALE = 3;
+export const RENDER_TILE = TILE_PX * TILE_SCALE;
+export const MAP_COLS = 80;
+export const MAP_ROWS = 60;
+export const PLAYER_FRAME_W = 59;
+export const PLAYER_FRAME_H = 49;
+export const MOVE_COOLDOWN_MS = 130;
+export const WALK_FRAME_MS = 100;
